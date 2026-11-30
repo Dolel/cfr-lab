@@ -1,5 +1,5 @@
 --!strict
--- cfr-lab / Experiment 6a — run-time operations a Roblox bot server would perform, in plain Luau.
+-- cfr-lab / Experiment 6a — run-time operations a game bot server would perform, in plain Luau.
 -- Each test prints: NAME ops seconds ns_per_op [extra].
 -- Usage: luau [--codegen] bench_runtime.luau
 

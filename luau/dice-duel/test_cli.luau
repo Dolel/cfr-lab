@@ -1,5 +1,5 @@
 --!strict
--- Standalone Luau test + benchmark of the Dice Duel bot modules (no Roblox API).
+-- Standalone Luau test + benchmark of the Dice Duel bot modules (no engine API).
 -- Usage (from this folder): luau [--codegen] test_cli.luau -a <sides> <iters>
 -- Prints STRAT lines (for the Python cross-check), timings and simulated match results.
 
@@ -12,7 +12,7 @@ local args = { ... }
 local sides = tonumber(args[1]) or 3
 local iters = tonumber(args[2]) or 200
 
--- tiny RNG shim with Roblox's Random interface (xorshift-ish LCG, deterministic)
+-- tiny RNG shim with a Random-style interface (xorshift-ish LCG, deterministic)
 local function makeRng(seed: number)
 	local state = seed
 	local rng = {}

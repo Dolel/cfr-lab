@@ -1,5 +1,5 @@
 --!strict
--- cfr-lab / Experiment 6a — CFR+ on Kuhn poker in plain Luau (no Roblox API).
+-- cfr-lab / Experiment 6a — CFR+ on Kuhn poker in plain Luau (no engine API).
 -- Vanilla traversal over the 6 deals, alternating updates, regrets buffered per pass and
 -- clipped after it (RM+), linear averaging (weight t). Prints timing and the average strategy
 -- as "key p_pass p_bet" lines so Python can compute its exploitability.

@@ -3,7 +3,7 @@
 -- response (RNR) against an opponent model, exact best-response value (for certificates) and
 -- expected values. Mirrors cfrlab/solvers.py and cfrlab/evaluate.py.
 -- Strategies are tables { [key] = { probs aligned with game:actions(claims) } }.
--- `yieldFn` (optional) is called every few thousand nodes so Roblox code can task.wait().
+-- `yieldFn` (optional) is called every few thousand nodes so host code can yield (e.g. task.wait()).
 
 local Solver = {}
 

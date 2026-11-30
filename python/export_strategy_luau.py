@@ -1,4 +1,4 @@
-"""Export a Dice Duel equilibrium (DCFR) as a Luau ModuleScript for the Roblox prototype.
+"""Export a Dice Duel equilibrium (DCFR) as a Luau module for the Luau prototype.
 
 The module returns { [infosetKey] = { probabilities aligned with DiceDuel:actions(claims) } } —
 the same format as Solver.dcfr in Luau, so DiceDuelServer can skip the start-up solve.
